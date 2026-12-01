@@ -8,12 +8,11 @@ class Solution {
            if(st.size() > 0 && st.peek() == ch)st.pop();
            else st.push(ch);
         }
+        StringBuilder sb = new StringBuilder();
         while(st.size() != 0){
-            str = str + st.pop();
+            sb.append(st.pop());
         }
-        for(int i=str.length()-1; i>=0; i--){
-            arr = arr + str.charAt(i);
-        }
-        return arr;
+        sb.reverse();
+        return sb.toString();
     }
 }
